@@ -1,0 +1,31 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>도서 목록</title>
+</head>
+<body>
+<h1>도서 목록</h1>
+<table border="1">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>제목</th>
+        <th>저자</th>
+        <th>가격</th>
+    </tr>
+    </thead>
+    <tbody>
+    {{#bookList}}
+        <tr>
+            <td>{{id}}</td>
+            <td>{{title}}</td>
+            <td>{{author}}</td>
+            <td>{{price}}</td>
+        </tr>
+    {{/bookList}}
+    </tbody>
+</table>
+<br>
+<a href="/books/new">새 책 등록하러 가기</a>
+</body>
+</html>

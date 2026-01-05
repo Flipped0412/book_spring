@@ -1,0 +1,25 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>도서 등록</title>
+</head>
+<body>
+    <h1>새 책 등록하기</h1>
+    <hr>
+    <form action="/books/create" method="post">
+        <div>
+            <label>책 제목 : </label>
+            <input type="text" name="title">
+        </div>
+        <div>
+            <label>지은이 : </label>
+            <input type="text" name="author">
+        </div>
+        <div>
+            <label>가 격 : </label>
+            <input type="number" name="price">
+        </div>
+        <button type="submit">등록</button>
+    </form>
+</body>
+</html>
